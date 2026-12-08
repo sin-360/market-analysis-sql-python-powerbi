@@ -1,0 +1,6 @@
+# Python dependencies for CDACL-006 Market Analysis notebook
+pandas
+numpy
+matplotlib
+SQLAlchemy
+PyMySQL
